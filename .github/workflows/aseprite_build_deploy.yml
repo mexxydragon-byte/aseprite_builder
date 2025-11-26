@@ -1,6 +1,6 @@
 name: Build and deploy Aseprite
 
-on: workflow_dispatch
+on:
   schedule:
     - cron: '0 0 * * *'
   push:
